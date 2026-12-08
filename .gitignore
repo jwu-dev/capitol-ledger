@@ -1,0 +1,6 @@
+node_modules
+dist
+server/cache
+*.local
+.DS_Store
+Thumbs.db

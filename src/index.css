@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f3f5f8;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-input: #f1f5f9;
+  --border-subtle: #dfe5ee;
+  --border-strong: #c2cedf;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-blue: #2563eb;
+  --accent-blue-soft: rgba(37, 99, 235, 0.12);
+  --gain: #059669;
+  --gain-soft: rgba(5, 150, 105, 0.12);
+  --loss: #e11d48;
+  --loss-soft: rgba(225, 29, 72, 0.12);
+  --amber: #d97706;
+  --amber-soft: rgba(217, 119, 6, 0.12);
+  --party-d: #2563eb;
+  --party-d-soft: rgba(37, 99, 235, 0.12);
+  --party-r: #dc2626;
+  --party-r-soft: rgba(220, 38, 38, 0.12);
+  --party-i: #7c3aed;
+  --party-i-soft: rgba(124, 58, 237, 0.12);
+  --chart-grid: #e2e8f0;
+}
+
+.dark {
+  --bg-canvas: #090d14;
+  --bg-surface: #101622;
+  --bg-elevated: #161f30;
+  --bg-input: #0c121d;
+  --border-subtle: #1f2b3f;
+  --border-strong: #32435f;
+  --text-primary: #f1f5f9;
+  --text-secondary: #9fb0c7;
+  --text-muted: #6f829c;
+  --accent-blue: #3b82f6;
+  --accent-blue-soft: rgba(59, 130, 246, 0.16);
+  --gain: #10b981;
+  --gain-soft: rgba(16, 185, 129, 0.15);
+  --loss: #f43f5e;
+  --loss-soft: rgba(244, 63, 94, 0.15);
+  --amber: #f59e0b;
+  --amber-soft: rgba(245, 158, 11, 0.15);
+  --party-d: #60a5fa;
+  --party-d-soft: rgba(96, 165, 250, 0.16);
+  --party-r: #f87171;
+  --party-r-soft: rgba(248, 113, 113, 0.16);
+  --party-i: #a78bfa;
+  --party-i-soft: rgba(167, 139, 250, 0.16);
+  --chart-grid: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pulse-live {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.25);
+  }
+}
+
+.live-dot {
+  animation: pulse-live 2s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
